@@ -1,0 +1,103 @@
+/* Reset some default styles */
+*
+
+body {
+  background-color: #1e1e2f;
+  color: #fff;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* App title */
+h1 {
+  text-align: center;
+  color: #00ffc8;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+/* Search bar styles */
+.search {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40px;
+  gap: 10px;
+}
+
+.search input {
+  width: 300px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 25px;
+  outline: none;
+  font-size: 1rem;
+  background-color: #2d2d44;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.search input:focus {
+  background-color: #373759;
+}
+
+.search img {
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  filter: brightness(0) invert(1);
+  transition: transform 0.2s;
+}
+
+.search img:hover {
+  transform: scale(1.1);
+}
+
+/* Movies container */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 25px;
+  padding: 0 20px;
+}
+
+/* Movie card */
+.movie-card {
+  background-color: #2d2d44;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  transition: transform 0.3s;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.movie-card .movie-info {
+  padding: 15px;
+}
+
+.movie-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.movie-card p {
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+/* Empty state */
+.empty {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 1.5rem;
+  color: #ff4f4f;
+}
